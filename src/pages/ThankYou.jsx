@@ -18,25 +18,25 @@ export default function ThankYou() {
       />
       <section className="section">
         <Container>
-          <div className="center" style={{ maxWidth: 760, margin: '0 auto' }}>
+          <div className="thank-wrap">
             <div className="thank-icon">
               <IconCheck />
             </div>
             <h1>Thank You For Signing Up</h1>
-            <p className="lead mt-10">
+            <p className="lead">
               Your details are with our team. A member of our team will contact you shortly to help
               you get started with Quantum AI Investing.
             </p>
-          </div>
 
-          <div className="mt-60" style={{ maxWidth: 880, margin: '0 auto' }}>
-            <Steps items={nextSteps} />
-          </div>
+            <div className="thank-steps">
+              <Steps items={nextSteps} />
+            </div>
 
-          <div className="center mt-60">
-            <BtnLink to="/" size="lg" icon>
-              Back To Home
-            </BtnLink>
+            <div className="thank-btn">
+              <BtnLink to="/" size="lg" icon>
+                Back To Home
+              </BtnLink>
+            </div>
           </div>
         </Container>
       </section>
