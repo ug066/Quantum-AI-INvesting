@@ -79,8 +79,6 @@ export default function RegisterForm({ title = 'Create Your Free Account', subti
     e.preventDefault();
     if (!agreed) {
       setAgreeError(true);
-      setStatus('err');
-      setFormError('Please agree to our Terms And Conditions and Privacy Policy to continue.');
       return;
     }
     const first = values.first_name.trim();
