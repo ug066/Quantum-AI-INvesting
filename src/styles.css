@@ -1514,7 +1514,7 @@ h4 {
 .site-footer {
   background: #efeee9;
   border-top: 1px solid rgba(0, 0, 0, 0.1);
-  padding: 7rem 0;
+  padding: 3rem 0 2.5rem;
   color: var(--muted);
 }
 
@@ -1544,7 +1544,7 @@ h4 {
   display: grid;
   grid-template-columns: 1.5fr 1fr 1fr;
   gap: 3rem;
-  padding: 3.5rem 0;
+  padding: 2rem 0;
   align-items: start;
 }
 
@@ -1594,7 +1594,7 @@ h4 {
   max-width: 900px;
   margin: 0 auto;
   text-align: center;
-  padding: 2rem 0 2.5rem;
+  padding: 1.25rem 0 1.5rem;
 }
 
 .footer-risk strong {
@@ -1609,7 +1609,7 @@ h4 {
   flex-wrap: wrap;
   color: var(--muted);
   font-size: 13.5px;
-  padding-top: 2rem;
+  padding-top: 1.25rem;
 }
 
 .footer-social {
