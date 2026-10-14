@@ -44,7 +44,8 @@ export default function AiTrading() {
                 </p>
                 <p>
                   For Australian investors, that means less time digging through spreadsheets and
-                  more time understanding what the market is actually doing.
+                  more time understanding what the market is actually doing. A quantum AI investment
+                  makes sense when it saves you time and keeps you honest about risk.
                 </p>
               </div>
             </div>

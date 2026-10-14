@@ -126,7 +126,7 @@ const faqs = [
   },
   {
     q: 'How To Invest In Quantum AI',
-    a: 'Quantum AI investing starts with research, not a deposit. Learn how the tools work, understand the risks, and start small with money you can afford to lose. Quantum AI Investing gives you the research side, so your decisions are based on clear information. Speak to a licensed adviser if you want guidance on your own situation.'
+    a: 'A quantum AI investment starts with research, not a deposit. Learn how the tools work, understand the risks, and start small with money you can afford to lose. Quantum AI Investing gives you the research side, so your decisions are based on clear information. Speak to a licensed adviser if you want guidance on your own situation.'
   },
   {
     q: 'Can I Invest In Quantum AI',
@@ -280,6 +280,10 @@ export default function Home() {
                   You can use it to review Australian and global stocks, track market movements,
                   and organise your research. The platform supports your thinking. It never makes
                   decisions for you.
+                </p>
+                <p>
+                  A quantum AI investment tool earns its place by making your research faster and
+                  clearer, not by making promises.
                 </p>
               </div>
               <Checklist

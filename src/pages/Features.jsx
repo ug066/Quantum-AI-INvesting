@@ -34,7 +34,7 @@ export default function Features() {
       <PageHero
         eyebrow="Features"
         title="Every Tool You Need To Research Smarter"
-        lead="A focused set of research tools built around patterns, trends, risk and clear analysis."
+        lead="Every quantum AI investment starts with research you can trust. A focused set of tools built around patterns, trends, risk and clear analysis."
       />
 
       <section className="section">
