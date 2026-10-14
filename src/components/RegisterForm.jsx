@@ -79,6 +79,8 @@ export default function RegisterForm({ title = 'Create Your Free Account', subti
     e.preventDefault();
     if (!agreed) {
       setAgreeError(true);
+      setStatus('err');
+      setFormError('Please agree to the Terms And Conditions to continue.');
       return;
     }
     const first = values.first_name.trim();
@@ -271,11 +273,6 @@ export default function RegisterForm({ title = 'Create Your Free Account', subti
             <Link to="/terms-and-conditions/">Terms And Conditions</Link>.
           </span>
         </label>
-        {agreeError && (
-          <p className="field-error" style={{ marginTop: 6 }}>
-            Please agree to our Privacy Policy and Terms And Conditions to continue.
-          </p>
-        )}
       </div>
 
       <button
