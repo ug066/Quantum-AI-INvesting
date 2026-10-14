@@ -68,6 +68,12 @@ const keyFeatures = [
     title: 'Stock Analysis',
     text: 'AI assisted analysis helps you review stock and market information in one place. Instead of jumping between sources, you get a clear, organised view of the data that matters.',
     bullets: ['Review stocks efficiently', 'Bring data together', 'Clear summaries in plain language']
+  },
+  {
+    icon: <IconClock />,
+    title: 'Backtesting Of Strategies',
+    text: 'Test your ideas against historical market data before you risk real money. See how a strategy would have performed in the past, so you can refine it with more confidence.',
+    bullets: ['Test ideas on historical data', 'Refine strategies before committing', 'Learn from past market behaviour']
   }
 ];
 
