@@ -29,7 +29,7 @@ export default function ThankYou() {
             </p>
           </div>
 
-          <div className="mt-60">
+          <div className="mt-60" style={{ maxWidth: 880, margin: '0 auto' }}>
             <Steps items={nextSteps} />
           </div>
 
