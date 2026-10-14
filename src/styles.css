@@ -1427,6 +1427,33 @@ h4 {
   color: var(--primary);
 }
 
+.agree-block {
+  margin-top: 20px;
+}
+
+.agree-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.55;
+  cursor: pointer;
+}
+
+.agree-label input {
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.agree-label a {
+  color: var(--primary);
+}
+
 /* ---------- legal pages ---------- */
 
 .legal-body {

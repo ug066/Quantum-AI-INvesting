@@ -46,6 +46,8 @@ export default function RegisterForm({ title = 'Create Your Free Account', subti
   const [country, setCountry] = useState('AU');
   const [pickerOpen, setPickerOpen] = useState(false);
   const [search, setSearch] = useState('');
+  const [agreed, setAgreed] = useState(false);
+  const [agreeError, setAgreeError] = useState(false);
 
   useEffect(() => {
     setCountry(detectCountry());
@@ -75,6 +77,12 @@ export default function RegisterForm({ title = 'Create Your Free Account', subti
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (!agreed) {
+      setAgreeError(true);
+      setStatus('err');
+      setFormError('Please agree to our Terms And Conditions and Privacy Policy to continue.');
+      return;
+    }
     const first = values.first_name.trim();
     const last = values.last_name.trim();
     const email = values.email.trim();
@@ -249,6 +257,29 @@ export default function RegisterForm({ title = 'Create Your Free Account', subti
         {errors.phone && <p className="field-error">Please enter a valid phone number.</p>}
       </div>
 
+      <div className="agree-block">
+        <label className="agree-label">
+          <input
+            type="checkbox"
+            checked={agreed}
+            onChange={(e) => {
+              setAgreed(e.target.checked);
+              if (e.target.checked) setAgreeError(false);
+            }}
+          />
+          <span>
+            Make sure to review and agree to our{' '}
+            <Link to="/privacy-policy/">Privacy Policy</Link> and{' '}
+            <Link to="/terms-and-conditions/">Terms And Conditions</Link>.
+          </span>
+        </label>
+        {agreeError && (
+          <p className="field-error" style={{ marginTop: 6 }}>
+            Please agree to our Privacy Policy and Terms And Conditions to continue.
+          </p>
+        )}
+      </div>
+
       <button
         type="submit"
         disabled={status === 'sending'}
@@ -263,12 +294,6 @@ export default function RegisterForm({ title = 'Create Your Free Account', subti
           {formError}
         </p>
       )}
-
-      <p className="form-fine-print">
-        By signing up, you agree to our{' '}
-        <Link to="/terms-and-conditions/">Terms And Conditions</Link> and{' '}
-        <Link to="/privacy-policy/">Privacy Policy</Link>.
-      </p>
     </form>
   );
 }
