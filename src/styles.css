@@ -1514,7 +1514,7 @@ h4 {
 .site-footer {
   background: #efeee9;
   border-top: 1px solid rgba(0, 0, 0, 0.1);
-  padding: 3rem 0 2.5rem;
+  padding: 3rem 0 1.25rem;
   color: var(--muted);
 }
 
