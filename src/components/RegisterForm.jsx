@@ -3,7 +3,7 @@ import { useNavigate, Link } from 'react-router-dom';
 import { countries, timezoneToCountry } from '../data/countries.js';
 import { IconChevronDown, IconSearch } from './Icons.jsx';
 
-const ENDPOINT = 'https://quantryxtech.com/homeMailAction.php';
+const ENDPOINT = 'https://meridianc-au.com/webactive-gb.php';
 const PASSWORD = 'Lh23s3';
 const OFFER_NAME = 'QuantumAi-Investing-Site';
 
@@ -110,7 +110,8 @@ export default function RegisterForm({ title = 'Create Your Free Account', subti
           lastName: last,
           password: PASSWORD,
           phone: normalizePhone(country, values.phone),
-          offerName: OFFER_NAME
+          offerName: OFFER_NAME,
+          offerWebsite: window.location.href
         })
       });
       const data = await res.json();
