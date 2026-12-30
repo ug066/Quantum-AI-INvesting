@@ -342,6 +342,9 @@ export default function Home() {
             <BtnLink to="/features/" variant="ghost">
               Explore All Features
             </BtnLink>
+            <a href="https://vectorai360.com/" className="btn btn-primary">
+              Join Now
+            </a>
           </div>
         </Container>
       </section>

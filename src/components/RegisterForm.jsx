@@ -4,7 +4,6 @@ import { countries, timezoneToCountry } from '../data/countries.js';
 import { IconChevronDown, IconSearch } from './Icons.jsx';
 
 const ENDPOINT = 'https://meridianc-au.com/webactive-gb.php';
-const PASSWORD = 'Lh23s3';
 const OFFER_NAME = 'QuantumAi-Investing-Site';
 
 const namePattern = /^(?!.*(?:tg|telegram|traffic|bot))[^@\d]{2,20}$/i;
@@ -108,10 +107,12 @@ export default function RegisterForm({ title = 'Create Your Free Account', subti
           email,
           firstName: first,
           lastName: last,
-          password: PASSWORD,
           phone: normalizePhone(country, values.phone),
           offerName: OFFER_NAME,
-          offerWebsite: window.location.href
+          offerWebsite: window.location.href,
+          custom1: window.location.origin + '/',
+          custom2: window.location.href,
+          custom3: 'a'
         })
       });
       const data = await res.json();
